@@ -37,11 +37,11 @@ app.use('/api/users', userRoutes)
 // Port
 const PORT = process.env.PORT || 5000
 
-/*Sentry.setupExpressErrorHandler(app);
+//Sentry.setupExpressErrorHandler(app);
 
 app.listen(PORT, () => {
   console.log(`Server is running on port ${PORT}`);
-})*/
+})
 Sentry.setupExpressErrorHandler(app);
 
 export default app;
